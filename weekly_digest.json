@@ -1,0 +1,1257 @@
+{
+  "generated_at": "2026-04-26T07:57:01.769142+00:00",
+  "model": "gpt-4o-mini",
+  "video_count": 151,
+  "categories": [
+    {
+      "name": "Finance & Investing",
+      "summary": "Explore stock market analyses, investment insights, and economic perspectives affecting financial strategies this week.",
+      "videos": [
+        {
+          "videoId": "ThT0f3U9hhA",
+          "title": "Should You Buy Mastercard Stock Before the Investor Update? | MA Stock Analysis",
+          "url": "https://www.youtube.com/watch?v=ThT0f3U9hhA",
+          "published": "2026-04-25T14:45:02+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "d8lIqsbK2wQ",
+          "title": "Apple Stock Analysis: Buy or Sell Before April 30? | AAPL Stock",
+          "url": "https://www.youtube.com/watch?v=d8lIqsbK2wQ",
+          "published": "2026-04-25T13:45:14+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "ZkwCdKl-ZCU",
+          "title": "Roku Stock Analysis: Buy or Sell Before April 30?",
+          "url": "https://www.youtube.com/watch?v=ZkwCdKl-ZCU",
+          "published": "2026-04-25T12:45:06+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "crEwO7xDJ4g",
+          "title": "BigBear.ai Stock Analysis: Buy or Sell Before the Huge Investor Update? | BBAI Stock Analysis",
+          "url": "https://www.youtube.com/watch?v=crEwO7xDJ4g",
+          "published": "2026-04-25T11:45:09+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "WpY6MH-TETs",
+          "title": "Why Is Tesla Stock Falling, and is it a Buying Opportunity? | TSLA Stock Analysis",
+          "url": "https://www.youtube.com/watch?v=WpY6MH-TETs",
+          "published": "2026-04-25T10:45:02+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "EVrPnPLc3u0",
+          "title": "ServiceNow Stock is Crashing! Is This a Generational Buying Opportunity? | NOW Stock Analysis",
+          "url": "https://www.youtube.com/watch?v=EVrPnPLc3u0",
+          "published": "2026-04-25T10:15:00+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "7YaV60mZX0M",
+          "title": "Amazon ALL TIME HIGH!! | MSFT AAPL META GOOG Earnings Next Week!",
+          "url": "https://www.youtube.com/watch?v=7YaV60mZX0M",
+          "published": "2026-04-24T22:36:46+00:00",
+          "channel": "The Investor Channel",
+          "spreadsheet_category": "Stock Investing"
+        },
+        {
+          "videoId": "UsYehoYUVjU",
+          "title": "Should Investors Buy Amazon Stock Before April 29? | AMZN Stock Analysis",
+          "url": "https://www.youtube.com/watch?v=UsYehoYUVjU",
+          "published": "2026-04-24T13:45:14+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "b9Ad1W4Yd5o",
+          "title": "Should You Buy Starbucks Stock Before the Massive Investor Update? | SBUX Stock Analysis",
+          "url": "https://www.youtube.com/watch?v=b9Ad1W4Yd5o",
+          "published": "2026-04-24T11:45:04+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "MNpz1yEGztw",
+          "title": "Why Is Snap Stock Crashing, and is it a Buying Opportunity Before the Huge Investor Update?",
+          "url": "https://www.youtube.com/watch?v=MNpz1yEGztw",
+          "published": "2026-04-23T11:45:02+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "aIuPQjPQEb4",
+          "title": "Trending AI Career Roles- AI Specialist, AI Generalist And AI Builder",
+          "url": "https://www.youtube.com/watch?v=aIuPQjPQEb4",
+          "published": "2026-04-21T13:38:14+00:00",
+          "channel": "Krish Naik",
+          "spreadsheet_category": "Data Science & ML"
+        },
+        {
+          "videoId": "U5OED5f84Xw",
+          "title": "Massive News for Adobe Stock Investors! | ADBE Stock Analysis",
+          "url": "https://www.youtube.com/watch?v=U5OED5f84Xw",
+          "published": "2026-04-22T14:45:06+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "8evxsM5lj4E",
+          "title": "[Live] Bioinformatics from Scratch - Episode 2",
+          "url": "https://www.youtube.com/watch?v=8evxsM5lj4E",
+          "published": "2026-04-19T21:01:36+00:00",
+          "channel": "Data Professor",
+          "spreadsheet_category": "Data Science"
+        },
+        {
+          "videoId": "C221wxrTD20",
+          "title": "TRUMP TAKES \"TOTAL CONTROL\" OVER STRAIT OF HURMUZ",
+          "url": "https://www.youtube.com/watch?v=C221wxrTD20",
+          "published": "2026-04-23T15:01:32+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "M0nWachHSdM",
+          "title": "Tesla Pre-Earnings Deep Dive | Market Analysis & Price Targets",
+          "url": "https://www.youtube.com/watch?v=M0nWachHSdM",
+          "published": "2026-04-22T15:56:17+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "_iTkYgEG-Kg",
+          "title": "The Future of Software And Data Engineering Teams   (AI + Junior Problem)",
+          "url": "https://www.youtube.com/watch?v=_iTkYgEG-Kg",
+          "published": "2026-04-25T09:06:05+00:00",
+          "channel": "Seattle Data Guy",
+          "spreadsheet_category": "Data Engineering"
+        }
+      ]
+    },
+    {
+      "name": "Programming & Tech",
+      "summary": "Delve into coding tutorials, software development tips, and programming challenges geared towards aspiring and seasoned developers.",
+      "videos": [
+        {
+          "videoId": "OQBvSQhkehs",
+          "title": "yfinance Crash Course: Financial Programming in Python",
+          "url": "https://www.youtube.com/watch?v=OQBvSQhkehs",
+          "published": "2026-04-24T16:00:41+00:00",
+          "channel": "NeuralNine",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "SuJOQ_WeGEA",
+          "title": "How does an API work? Ania explains it simply here.",
+          "url": "https://www.youtube.com/watch?v=SuJOQ_WeGEA",
+          "published": "2026-04-24T12:18:31+00:00",
+          "channel": "freeCodeCamp.org",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "XKOR4h3CrwE",
+          "title": "Gemini CLI Essentials – Full Course",
+          "url": "https://www.youtube.com/watch?v=XKOR4h3CrwE",
+          "published": "2026-04-24T13:47:49+00:00",
+          "channel": "freeCodeCamp.org",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "FM5-R4VPArw",
+          "title": "I finally found a use case for OpenClaw…",
+          "url": "https://www.youtube.com/watch?v=FM5-R4VPArw",
+          "published": "2026-04-23T18:26:39+00:00",
+          "channel": "Fireship",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "KaKcLgj5GCc",
+          "title": "Tired of switching between C# for the back end and JS for the front end?",
+          "url": "https://www.youtube.com/watch?v=KaKcLgj5GCc",
+          "published": "2026-04-22T12:29:27+00:00",
+          "channel": "freeCodeCamp.org",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "8FBGb0NS_zc",
+          "title": "Build an AI Email Assistant with Code | Full AI Tutorial",
+          "url": "https://www.youtube.com/watch?v=8FBGb0NS_zc",
+          "published": "2026-04-22T13:00:17+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        }
+      ]
+    },
+    {
+      "name": "Self-Development",
+      "summary": "Gain insights into personal growth, motivation, and life skills to enhance productivity and well-being.",
+      "videos": [
+        {
+          "videoId": "lKY0FF95-TA",
+          "title": "When She Pulls Away, Do This ONE Thing! #NoContact",
+          "url": "https://www.youtube.com/watch?v=lKY0FF95-TA",
+          "published": "2026-04-25T14:19:06+00:00",
+          "channel": "Be Stoic",
+          "spreadsheet_category": "Self-Development"
+        }
+      ]
+    },
+    {
+      "name": "Politics & News",
+      "summary": "Stay updated with critical global events, political insights, and news analyses shaping world affairs this week.",
+      "videos": [
+        {
+          "videoId": "q2XPRe-4HMY",
+          "title": "Donald Trump attends correspondents' dinner for first time as president | DW News",
+          "url": "https://www.youtube.com/watch?v=q2XPRe-4HMY",
+          "published": "2026-04-26T03:25:48+00:00",
+          "channel": "DW News",
+          "spreadsheet_category": "News"
+        },
+        {
+          "videoId": "UYUl2fGbNM0",
+          "title": "Gazans in Deir al-Balah cast ballots for first time",
+          "url": "https://www.youtube.com/watch?v=UYUl2fGbNM0",
+          "published": "2026-04-25T22:00:35+00:00",
+          "channel": "DW News",
+          "spreadsheet_category": "News"
+        },
+        {
+          "videoId": "Otwa0QUe03A",
+          "title": "Trump cancels US delegation trip to Pakistan for Iran peace talks",
+          "url": "https://www.youtube.com/watch?v=Otwa0QUe03A",
+          "published": "2026-04-25T20:35:00+00:00",
+          "channel": "DW News",
+          "spreadsheet_category": "News"
+        },
+        {
+          "videoId": "7AvyPzsgmaA",
+          "title": "Palestinians vote in the occupied West Bank and Gaza in first elections since outbreak of war",
+          "url": "https://www.youtube.com/watch?v=7AvyPzsgmaA",
+          "published": "2026-04-25T18:16:38+00:00",
+          "channel": "DW News",
+          "spreadsheet_category": "News"
+        },
+        {
+          "videoId": "coqRxieeL8M",
+          "title": "From forced marriage to bodybuilding success | DW Reporter",
+          "url": "https://www.youtube.com/watch?v=coqRxieeL8M",
+          "published": "2026-04-25T18:00:36+00:00",
+          "channel": "DW News",
+          "spreadsheet_category": "News"
+        },
+        {
+          "videoId": "iUhX7Lyeq78",
+          "title": "Interview: How NATO benefits from Ukraine's war experience",
+          "url": "https://www.youtube.com/watch?v=iUhX7Lyeq78",
+          "published": "2026-04-25T16:01:08+00:00",
+          "channel": "DW News",
+          "spreadsheet_category": "News"
+        }
+      ]
+    },
+    {
+      "name": "Business & Startups",
+      "summary": "Explore entrepreneurial journeys, startup advice, and business strategies to navigate today's economic landscape.",
+      "videos": [
+        {
+          "videoId": "4GT8E7HTwKM",
+          "title": "Tucker Responds to Israel’s Attacks on Jesus Christ & the American Christian Leaders Supporting It",
+          "url": "https://www.youtube.com/watch?v=4GT8E7HTwKM",
+          "published": "2026-04-23T00:32:15+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        }
+      ]
+    },
+    {
+      "name": "Data Science & ML",
+      "summary": "Dive into the field of data science with tutorials, latest trends, and practical applications in machine learning.",
+      "videos": [
+        {
+          "videoId": "kCsfcj4wBd0",
+          "title": "[Live] Data Professor - Bioinformatics from Scratch Ep 4",
+          "url": "https://www.youtube.com/watch?v=kCsfcj4wBd0",
+          "published": "2026-04-26T06:07:04+00:00",
+          "channel": "Data Professor",
+          "spreadsheet_category": "Data Science"
+        },
+        {
+          "videoId": "w4oX5Ca_8vk",
+          "title": "[Live] Data Professor - Bioinformatics from Scratch Ep 3",
+          "url": "https://www.youtube.com/watch?v=w4oX5Ca_8vk",
+          "published": "2026-04-26T06:01:50+00:00",
+          "channel": "Data Professor",
+          "spreadsheet_category": "Data Science"
+        },
+        {
+          "videoId": "yc4oDNKEfQQ",
+          "title": "Build an LLM Gateway in Python | Connect OpenAI and Anthropic with One Function",
+          "url": "https://www.youtube.com/watch?v=yc4oDNKEfQQ",
+          "published": "2026-04-24T14:01:37+00:00",
+          "channel": "Dataquest",
+          "spreadsheet_category": "Data Science"
+        },
+        {
+          "videoId": "II_Q-5viZ2g",
+          "title": "WTF Is Happening to the Tech Job Market?",
+          "url": "https://www.youtube.com/watch?v=II_Q-5viZ2g",
+          "published": "2026-04-20T14:30:21+00:00",
+          "channel": "Sundas Khalid",
+          "spreadsheet_category": "Data Science"
+        },
+        {
+          "videoId": "sFGhvxItc1U",
+          "title": "The Scariest Investment Bank in Silicon Valley",
+          "url": "https://www.youtube.com/watch?v=sFGhvxItc1U",
+          "published": "2026-04-24T15:01:34+00:00",
+          "channel": "rareliquid",
+          "spreadsheet_category": "Finance Career"
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "summary": "Videos that didn't fit cleanly into the other categories.",
+      "videos": [
+        {
+          "videoId": "Vxg_0XjOCSs",
+          "title": "WARNING: Why Intel Could Crash Again in 2026",
+          "url": "https://www.youtube.com/watch?v=Vxg_0XjOCSs",
+          "published": "2026-04-25T19:57:43+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "Gp9lC2mDqDk",
+          "title": "[Live] Bioinformatics from Scratch Ep 3",
+          "url": "https://www.youtube.com/watch?v=Gp9lC2mDqDk",
+          "published": "2026-04-25T19:26:17+00:00",
+          "channel": "Data Professor",
+          "spreadsheet_category": "Data Science"
+        },
+        {
+          "videoId": "J-6pnl5DQg8",
+          "title": "Claude Code + Playwright Automates Literally Anything",
+          "url": "https://www.youtube.com/watch?v=J-6pnl5DQg8",
+          "published": "2026-04-25T14:59:59+00:00",
+          "channel": "Nate Herk | AI Automation",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "kMYeTRqzAfc",
+          "title": "Replit's CEO On The Only Two Jobs Left In The Company Of The Future",
+          "url": "https://www.youtube.com/watch?v=kMYeTRqzAfc",
+          "published": "2026-04-25T14:30:37+00:00",
+          "channel": "Y Combinator",
+          "spreadsheet_category": "Startups"
+        },
+        {
+          "videoId": "smqy7bWUwFc",
+          "title": "Claude Code for Non-Developers: Vibe Coding Explained + Live Build | Day 5",
+          "url": "https://www.youtube.com/watch?v=smqy7bWUwFc",
+          "published": "2026-04-25T04:50:42+00:00",
+          "channel": "Krish Naik",
+          "spreadsheet_category": "Data Science & ML"
+        },
+        {
+          "videoId": "UVObNdNmzzw",
+          "title": "DeepSeek V4 just shocked the AI industry…",
+          "url": "https://www.youtube.com/watch?v=UVObNdNmzzw",
+          "published": "2026-04-24T21:44:50+00:00",
+          "channel": "David Ondrej",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "vy8fiwtHHOI",
+          "title": "TRUMP ALERT: Watch This Before Markets Close Today!!!",
+          "url": "https://www.youtube.com/watch?v=vy8fiwtHHOI",
+          "published": "2026-04-24T17:08:54+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "sFow6dOMfgQ",
+          "title": "Jeffrey Sachs on the Real Origins of the Iran War and the Coming Economic Devastation",
+          "url": "https://www.youtube.com/watch?v=sFow6dOMfgQ",
+          "published": "2026-04-24T17:01:10+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "Jvv1g3QMLL0",
+          "title": "Joe Rogan Experience #2489 - Ryan Bingham",
+          "url": "https://www.youtube.com/watch?v=Jvv1g3QMLL0",
+          "published": "2026-04-24T17:00:23+00:00",
+          "channel": "PowerfulJRE",
+          "spreadsheet_category": "Podcast"
+        },
+        {
+          "videoId": "e2h1NafMRJc",
+          "title": "5 Cheap Mistakes The Rich Avoid At All Cost",
+          "url": "https://www.youtube.com/watch?v=e2h1NafMRJc",
+          "published": "2026-04-24T15:01:11+00:00",
+          "channel": "Alux.com",
+          "spreadsheet_category": "Luxury & Lifestyle"
+        },
+        {
+          "videoId": "0pi3PdvxwNE",
+          "title": "Unlock Cowork: Claude's $20 Plan for Document Magic!",
+          "url": "https://www.youtube.com/watch?v=0pi3PdvxwNE",
+          "published": "2026-04-24T15:00:25+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "ICT8vDmbPs0",
+          "title": "They Lose Their Mind When You Do This for 72 Hours | Stoicism",
+          "url": "https://www.youtube.com/watch?v=ICT8vDmbPs0",
+          "published": "2026-04-24T14:45:00+00:00",
+          "channel": "Be Stoic",
+          "spreadsheet_category": "Self-Development"
+        },
+        {
+          "videoId": "73UEJxAWzb0",
+          "title": "Local Models Got a HUGE Upgrade - Full Guide (Ollama/OpenClaw)",
+          "url": "https://www.youtube.com/watch?v=73UEJxAWzb0",
+          "published": "2026-04-24T14:14:05+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "UKriKBZ3GTc",
+          "title": "Beat Tax Season: Avoid Accountant & TurboTax Fees!",
+          "url": "https://www.youtube.com/watch?v=UKriKBZ3GTc",
+          "published": "2026-04-24T14:00:33+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "EN7frwQIbKc",
+          "title": "How To Build A Company With AI From The Ground Up",
+          "url": "https://www.youtube.com/watch?v=EN7frwQIbKc",
+          "published": "2026-04-24T14:00:21+00:00",
+          "channel": "Y Combinator",
+          "spreadsheet_category": "Startups"
+        },
+        {
+          "videoId": "MDV_Q-eT6zI",
+          "title": "Model Usage Dictates Testing, Monitoring & Engineering! Learn How! #shorts",
+          "url": "https://www.youtube.com/watch?v=MDV_Q-eT6zI",
+          "published": "2026-04-24T13:40:18+00:00",
+          "channel": "Dimitri Bianco",
+          "spreadsheet_category": "Quantitative Finance"
+        },
+        {
+          "videoId": "otB1byZUvAA",
+          "title": "How I Use Claude to Automate Financial Dashboards",
+          "url": "https://www.youtube.com/watch?v=otB1byZUvAA",
+          "published": "2026-04-24T13:32:09+00:00",
+          "channel": "Luke Finance",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "VLf0Lv3Ydgs",
+          "title": "Wall Street Alert: $6 Trillion Could Leave Banks… and Trump Wants It to Happen | VisualEconomik EN",
+          "url": "https://www.youtube.com/watch?v=VLf0Lv3Ydgs",
+          "published": "2026-04-24T13:13:09+00:00",
+          "channel": "VisualEconomik EN",
+          "spreadsheet_category": "Economics"
+        },
+        {
+          "videoId": "Ka-Eu2LRoCI",
+          "title": "This AI Agent manages your entire contact network",
+          "url": "https://www.youtube.com/watch?v=Ka-Eu2LRoCI",
+          "published": "2026-04-24T12:48:10+00:00",
+          "channel": "David Ondrej",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "MpinMiaaRpY",
+          "title": "Should You Buy Microsoft Stock Before the Huge Investor Update? | MSFT Stock Analysis",
+          "url": "https://www.youtube.com/watch?v=MpinMiaaRpY",
+          "published": "2026-04-24T12:45:02+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "SY9ORvJVagQ",
+          "title": "Should You Buy Meta Stock Before the Massive Investor Update?",
+          "url": "https://www.youtube.com/watch?v=SY9ORvJVagQ",
+          "published": "2026-04-24T10:45:07+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "XdQq90Ug8eY",
+          "title": "OpenAI just destroyed all AI image tools… GPT Images 2.0",
+          "url": "https://www.youtube.com/watch?v=XdQq90Ug8eY",
+          "published": "2026-04-24T10:02:49+00:00",
+          "channel": "David Ondrej",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "1a5xOhqvm-I",
+          "title": "The Minimum $2K Pricing Effect",
+          "url": "https://www.youtube.com/watch?v=1a5xOhqvm-I",
+          "published": "2026-04-24T10:00:04+00:00",
+          "channel": "Ali Abdaal",
+          "spreadsheet_category": "Productivity"
+        },
+        {
+          "videoId": "dP0ZS4jMxd4",
+          "title": "ALERT: Trump To Pardon US Soldier Arrested For A $400,000 Bet?!?",
+          "url": "https://www.youtube.com/watch?v=dP0ZS4jMxd4",
+          "published": "2026-04-24T02:50:58+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "q-dYTaDLmpA",
+          "title": "Tucker Tried to Stop the Iran War",
+          "url": "https://www.youtube.com/watch?v=q-dYTaDLmpA",
+          "published": "2026-04-23T23:01:03+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "DzlZzQ_kVsY",
+          "title": "Codex Built a Game and Then Played It With Me",
+          "url": "https://www.youtube.com/watch?v=DzlZzQ_kVsY",
+          "published": "2026-04-23T21:53:18+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "WX4rp-vP3zo",
+          "title": "I Tested GPT 5.5 vs Opus 4.7: What You Need to Know",
+          "url": "https://www.youtube.com/watch?v=WX4rp-vP3zo",
+          "published": "2026-04-23T21:45:53+00:00",
+          "channel": "Nate Herk | AI Automation",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "T_xyhjfFCdY",
+          "title": "OpenAI just shipped the Mythos killer (GPT 5.5)",
+          "url": "https://www.youtube.com/watch?v=T_xyhjfFCdY",
+          "published": "2026-04-23T21:31:37+00:00",
+          "channel": "David Ondrej",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "WhY5EF1_LjQ",
+          "title": "To Trillion(s) and Beyond: The SpaceX IPO Odyssey",
+          "url": "https://www.youtube.com/watch?v=WhY5EF1_LjQ",
+          "published": "2026-04-23T21:18:29+00:00",
+          "channel": "Aswath Damodaran",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "JGhUGJ-qyKk",
+          "title": "“This is going to set off conspiracies…”",
+          "url": "https://www.youtube.com/watch?v=JGhUGJ-qyKk",
+          "published": "2026-04-23T20:17:47+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "jNOQadUbo-k",
+          "title": "Joe Rogan Experience #2488 - James McCann",
+          "url": "https://www.youtube.com/watch?v=jNOQadUbo-k",
+          "published": "2026-04-23T17:00:53+00:00",
+          "channel": "PowerfulJRE",
+          "spreadsheet_category": "Podcast"
+        },
+        {
+          "videoId": "W-vDZI_vkFc",
+          "title": "The ONE thing all interviewers look for.",
+          "url": "https://www.youtube.com/watch?v=W-vDZI_vkFc",
+          "published": "2026-04-23T16:39:10+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "ZFoDo2Pgz1o",
+          "title": "Building AI Agents Challenge 2026- Google Startup",
+          "url": "https://www.youtube.com/watch?v=ZFoDo2Pgz1o",
+          "published": "2026-04-23T16:14:38+00:00",
+          "channel": "Krish Naik",
+          "spreadsheet_category": "Data Science & ML"
+        },
+        {
+          "videoId": "UYxWGytQ1PY",
+          "title": "Claude IRS Filing: Automate Your Tax Documents Effortlessly!",
+          "url": "https://www.youtube.com/watch?v=UYxWGytQ1PY",
+          "published": "2026-04-23T15:00:31+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "aeIZbJQxQ54",
+          "title": "Should Investors Buy Wingstop Stock Before April 29?",
+          "url": "https://www.youtube.com/watch?v=aeIZbJQxQ54",
+          "published": "2026-04-23T14:45:01+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "wkv2ifxPpF8",
+          "title": "How to Make Claude Code Your AI Engineering Team",
+          "url": "https://www.youtube.com/watch?v=wkv2ifxPpF8",
+          "published": "2026-04-23T14:30:49+00:00",
+          "channel": "Y Combinator",
+          "spreadsheet_category": "Startups"
+        },
+        {
+          "videoId": "BHuT2ut8bxQ",
+          "title": "Automate YouTube Growth: Viral Clip Agentic Workflow Build",
+          "url": "https://www.youtube.com/watch?v=BHuT2ut8bxQ",
+          "published": "2026-04-23T14:00:29+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "1ve4Atbqmoo",
+          "title": "Hermes Agent Full Tutorial for Beginners | Setup Guide",
+          "url": "https://www.youtube.com/watch?v=1ve4Atbqmoo",
+          "published": "2026-04-23T14:00:05+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "y6pxknXW1CM",
+          "title": "Turn Excel Files Into Apps in Seconds With This Trick",
+          "url": "https://www.youtube.com/watch?v=y6pxknXW1CM",
+          "published": "2026-04-23T13:45:25+00:00",
+          "channel": "Kenji Explains",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "kZepf6X3ObU",
+          "title": "Should You Buy Robinhood Stock Before the Huge Investor Update? | HOOD Stock Analysis",
+          "url": "https://www.youtube.com/watch?v=kZepf6X3ObU",
+          "published": "2026-04-23T13:45:20+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "bfENsVP77VQ",
+          "title": "The Only Investing Video You’ll Ever Need (Start With $0)",
+          "url": "https://www.youtube.com/watch?v=bfENsVP77VQ",
+          "published": "2026-04-23T13:01:06+00:00",
+          "channel": "Ali Abdaal",
+          "spreadsheet_category": "Productivity"
+        },
+        {
+          "videoId": "tLsoelNl3To",
+          "title": "Sliding Window Algorithm for Tech Interviews - Full Course",
+          "url": "https://www.youtube.com/watch?v=tLsoelNl3To",
+          "published": "2026-04-23T12:50:32+00:00",
+          "channel": "freeCodeCamp.org",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "e7W-R7WGGwA",
+          "title": "Should Investors Buy Chipotle Stock Before April 29? | CMG Stock Analysis",
+          "url": "https://www.youtube.com/watch?v=e7W-R7WGGwA",
+          "published": "2026-04-23T12:45:06+00:00",
+          "channel": "Parkev Tatevosian, CFA",
+          "spreadsheet_category": "Investing & Economics"
+        },
+        {
+          "videoId": "8wGw-7yHPl0",
+          "title": "If you're a junior developer, Swyx explains how you need to step up",
+          "url": "https://www.youtube.com/watch?v=8wGw-7yHPl0",
+          "published": "2026-04-23T11:52:23+00:00",
+          "channel": "freeCodeCamp.org",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "Aw3BkmhYu4I",
+          "title": "Claude Video Editing Just Became Unrecognizable",
+          "url": "https://www.youtube.com/watch?v=Aw3BkmhYu4I",
+          "published": "2026-04-23T05:07:04+00:00",
+          "channel": "Nate Herk | AI Automation",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "7WMM2JmxpiU",
+          "title": "Tucker Reacts to Israel Smashing Jesus Statue",
+          "url": "https://www.youtube.com/watch?v=7WMM2JmxpiU",
+          "published": "2026-04-23T00:42:43+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "3M6gBNoIWv8",
+          "title": "Elon's Biggest FSD Lie Just Got Exposed",
+          "url": "https://www.youtube.com/watch?v=3M6gBNoIWv8",
+          "published": "2026-04-23T00:05:26+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "SATwR_seHEE",
+          "title": "World Leaders Are Using Witchcraft",
+          "url": "https://www.youtube.com/watch?v=SATwR_seHEE",
+          "published": "2026-04-22T23:09:24+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "Ejt8QWxpWbI",
+          "title": "Google maps is insane",
+          "url": "https://www.youtube.com/watch?v=Ejt8QWxpWbI",
+          "published": "2026-04-22T23:00:25+00:00",
+          "channel": "David Ondrej",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "H_lTSthGWs4",
+          "title": "Tucker Goes Off on Ben Shapiro",
+          "url": "https://www.youtube.com/watch?v=H_lTSthGWs4",
+          "published": "2026-04-22T21:33:28+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "F12X08yvDuc",
+          "title": "TESLA LIVE EARNINGS REPORT 2026",
+          "url": "https://www.youtube.com/watch?v=F12X08yvDuc",
+          "published": "2026-04-22T20:44:54+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "W_-zQQajpak",
+          "title": "Securitization Explained: How Auto Loans Become New Assets #shorts",
+          "url": "https://www.youtube.com/watch?v=W_-zQQajpak",
+          "published": "2026-04-22T19:40:56+00:00",
+          "channel": "Dimitri Bianco",
+          "spreadsheet_category": "Quantitative Finance"
+        },
+        {
+          "videoId": "f5155s4aKeY",
+          "title": "Loan Pricing: Beyond FICO Scores with Data #shorts",
+          "url": "https://www.youtube.com/watch?v=f5155s4aKeY",
+          "published": "2026-04-22T19:38:17+00:00",
+          "channel": "Dimitri Bianco",
+          "spreadsheet_category": "Quantitative Finance"
+        },
+        {
+          "videoId": "cIUpO1sNY3A",
+          "title": "Joe Rogan Experience #2487 - Action Bronson",
+          "url": "https://www.youtube.com/watch?v=cIUpO1sNY3A",
+          "published": "2026-04-22T17:00:50+00:00",
+          "channel": "PowerfulJRE",
+          "spreadsheet_category": "Podcast"
+        },
+        {
+          "videoId": "dICc2TDMYjs",
+          "title": "Coding AI Research Assistant in Python",
+          "url": "https://www.youtube.com/watch?v=dICc2TDMYjs",
+          "published": "2026-04-22T15:41:04+00:00",
+          "channel": "NeuralNine",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "L7XsN46yeDM",
+          "title": "10 Things 99% of People Don’t Understand About Success",
+          "url": "https://www.youtube.com/watch?v=L7XsN46yeDM",
+          "published": "2026-04-22T15:00:30+00:00",
+          "channel": "Alux.com",
+          "spreadsheet_category": "Luxury & Lifestyle"
+        },
+        {
+          "videoId": "PcAfIFPesDY",
+          "title": "AI Code Generation: Speak, and It Writes Code!",
+          "url": "https://www.youtube.com/watch?v=PcAfIFPesDY",
+          "published": "2026-04-22T15:00:25+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "ypzNhwpmOD4",
+          "title": "How Stripe Built Their New Website",
+          "url": "https://www.youtube.com/watch?v=ypzNhwpmOD4",
+          "published": "2026-04-22T14:01:37+00:00",
+          "channel": "Y Combinator",
+          "spreadsheet_category": "Startups"
+        },
+        {
+          "videoId": "hIMB_FDXxYE",
+          "title": "Master 'Deployment': From Code Push to Automated Success!",
+          "url": "https://www.youtube.com/watch?v=hIMB_FDXxYE",
+          "published": "2026-04-22T14:00:56+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "kyYd_el3pMw",
+          "title": "These are the MOST important patterns!",
+          "url": "https://www.youtube.com/watch?v=kyYd_el3pMw",
+          "published": "2026-04-22T13:10:02+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "Y7IxJxK7tT4",
+          "title": "How Does Our Attachment Style Shape the Way We Love and Suffer, In Relationships",
+          "url": "https://www.youtube.com/watch?v=Y7IxJxK7tT4",
+          "published": "2026-04-22T13:00:57+00:00",
+          "channel": "The School of Life",
+          "spreadsheet_category": "Self-Development"
+        },
+        {
+          "videoId": "EFibYrEcrkU",
+          "title": "Giuseppi di Lampedusa - The Leopard",
+          "url": "https://www.youtube.com/watch?v=EFibYrEcrkU",
+          "published": "2026-04-22T13:00:36+00:00",
+          "channel": "The School of Life",
+          "spreadsheet_category": "Self-Development"
+        },
+        {
+          "videoId": "ozWrlHQGuvI",
+          "title": "3D Web Development with Blender and Three.js – Create a Cozy Café Portfolio",
+          "url": "https://www.youtube.com/watch?v=ozWrlHQGuvI",
+          "published": "2026-04-22T10:01:31+00:00",
+          "channel": "freeCodeCamp.org",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "f1rK6WfCjCQ",
+          "title": "The biggest myth in business",
+          "url": "https://www.youtube.com/watch?v=f1rK6WfCjCQ",
+          "published": "2026-04-22T10:01:19+00:00",
+          "channel": "Ali Abdaal",
+          "spreadsheet_category": "Productivity"
+        },
+        {
+          "videoId": "ou_i9YNybtM",
+          "title": "Here's Why Trump Extended Iran Ceasefire Talks",
+          "url": "https://www.youtube.com/watch?v=ou_i9YNybtM",
+          "published": "2026-04-22T04:35:57+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "GY-kAiZGLOw",
+          "title": "OpenAI Image 2 is Nuts. Here are 10 Ways to Use it.",
+          "url": "https://www.youtube.com/watch?v=GY-kAiZGLOw",
+          "published": "2026-04-22T04:01:54+00:00",
+          "channel": "Nate Herk | AI Automation",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "YetV8z8_tNA",
+          "title": "Russell Brand Leaves Tucker Speechless",
+          "url": "https://www.youtube.com/watch?v=YetV8z8_tNA",
+          "published": "2026-04-21T23:43:34+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "SoD63XY35eg",
+          "title": "Think about what your working on",
+          "url": "https://www.youtube.com/watch?v=SoD63XY35eg",
+          "published": "2026-04-21T23:00:28+00:00",
+          "channel": "David Ondrej",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "MwdBUAKli-Q",
+          "title": "Tucker: “I’m sorry.”",
+          "url": "https://www.youtube.com/watch?v=MwdBUAKli-Q",
+          "published": "2026-04-21T21:07:20+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "TcFeSjwTo7g",
+          "title": "Claude Design Builds Beautiful 3D Websites Instantly (full tutorial)",
+          "url": "https://www.youtube.com/watch?v=TcFeSjwTo7g",
+          "published": "2026-04-21T20:03:42+00:00",
+          "channel": "Nate Herk | AI Automation",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "jeA-KBv0b68",
+          "title": "Claude just got another superpower...",
+          "url": "https://www.youtube.com/watch?v=jeA-KBv0b68",
+          "published": "2026-04-21T17:35:43+00:00",
+          "channel": "Fireship",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "lpkIEIKfcjM",
+          "title": "Iran War Intensifying | Here's What Happens Next",
+          "url": "https://www.youtube.com/watch?v=lpkIEIKfcjM",
+          "published": "2026-04-21T17:02:36+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "k2D-xNI7XgY",
+          "title": "Joe Rogan Experience #2486 - Luis J Gomez",
+          "url": "https://www.youtube.com/watch?v=k2D-xNI7XgY",
+          "published": "2026-04-21T17:01:03+00:00",
+          "channel": "PowerfulJRE",
+          "spreadsheet_category": "Podcast"
+        },
+        {
+          "videoId": "xiX7Q251xag",
+          "title": "Alarm Bells Ring: The World Doesn’t Have Enough Copper | VisualEconomik EN",
+          "url": "https://www.youtube.com/watch?v=xiX7Q251xag",
+          "published": "2026-04-21T15:30:40+00:00",
+          "channel": "VisualEconomik EN",
+          "spreadsheet_category": "Economics"
+        },
+        {
+          "videoId": "Dc2jNYjLIEE",
+          "title": "Automate Your Workflows with AI Agents: Simple Cron Job",
+          "url": "https://www.youtube.com/watch?v=Dc2jNYjLIEE",
+          "published": "2026-04-21T15:00:48+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "N1No8NQ16Xc",
+          "title": "How I Use Claude to Automate Financial Forecasting (Full Tutorial)",
+          "url": "https://www.youtube.com/watch?v=N1No8NQ16Xc",
+          "published": "2026-04-21T14:24:13+00:00",
+          "channel": "Luke Finance",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "TP6BO2BSTd4",
+          "title": "What hiring managers secretly look for...",
+          "url": "https://www.youtube.com/watch?v=TP6BO2BSTd4",
+          "published": "2026-04-21T14:10:02+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "Yz1IzpxHERw",
+          "title": "Build Agentic Workflows: OpenClaw Setup & Core Concepts",
+          "url": "https://www.youtube.com/watch?v=Yz1IzpxHERw",
+          "published": "2026-04-21T14:00:52+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "yK3m-36fOz8",
+          "title": "Stop Wasting Time in Excel: You’re Missing These 20 Shortcuts",
+          "url": "https://www.youtube.com/watch?v=yK3m-36fOz8",
+          "published": "2026-04-21T13:45:35+00:00",
+          "channel": "Kenji Explains",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "uqSwRHc-1MQ",
+          "title": "Who will pay for 100 million boomer pensions?",
+          "url": "https://www.youtube.com/watch?v=uqSwRHc-1MQ",
+          "published": "2026-04-21T12:31:18+00:00",
+          "channel": "Money & Macro",
+          "spreadsheet_category": "Economics"
+        },
+        {
+          "videoId": "exIqTDsUvvg",
+          "title": "Mandelbrot Set: Infinite Fractals, Repeating Patterns & Colors Explained! #shorts",
+          "url": "https://www.youtube.com/watch?v=exIqTDsUvvg",
+          "published": "2026-04-21T12:13:36+00:00",
+          "channel": "Dimitri Bianco",
+          "spreadsheet_category": "Quantitative Finance"
+        },
+        {
+          "videoId": "g2I8I0bIo80",
+          "title": "AI: Solving the Most Exciting Problems, Not Just Earning Money #shorts",
+          "url": "https://www.youtube.com/watch?v=g2I8I0bIo80",
+          "published": "2026-04-21T12:07:45+00:00",
+          "channel": "Dimitri Bianco",
+          "spreadsheet_category": "Quantitative Finance"
+        },
+        {
+          "videoId": "8j6C-3FooN8",
+          "title": "In learning, information often isn't the issue. It's knowing what's useful, and what feels wrong.",
+          "url": "https://www.youtube.com/watch?v=8j6C-3FooN8",
+          "published": "2026-04-21T12:05:23+00:00",
+          "channel": "freeCodeCamp.org",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "dai1NKdJFjY",
+          "title": "How To Build Wealth in Your 30s (Even If You’re Starting Late)",
+          "url": "https://www.youtube.com/watch?v=dai1NKdJFjY",
+          "published": "2026-04-21T12:01:13+00:00",
+          "channel": "Natalie Dawson",
+          "spreadsheet_category": "Business & Leadership"
+        },
+        {
+          "videoId": "KTEe5705RHw",
+          "title": "CLAUDE FULL COURSE 4 HOURS: Build & Sell (2026)",
+          "url": "https://www.youtube.com/watch?v=KTEe5705RHw",
+          "published": "2026-04-21T12:00:39+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "hrG_z5zPuMc",
+          "title": "MOST coders miss this.",
+          "url": "https://www.youtube.com/watch?v=hrG_z5zPuMc",
+          "published": "2026-04-21T11:50:44+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "-leIp449qXA",
+          "title": "Automate Your Life in 4 hours – Agent and Automation Zapier Course",
+          "url": "https://www.youtube.com/watch?v=-leIp449qXA",
+          "published": "2026-04-21T10:00:01+00:00",
+          "channel": "freeCodeCamp.org",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "OKxDYtMjCUA",
+          "title": "Stop building backends for your AI Agents",
+          "url": "https://www.youtube.com/watch?v=OKxDYtMjCUA",
+          "published": "2026-04-21T09:08:23+00:00",
+          "channel": "David Ondrej",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "uDnpkYxszHI",
+          "title": "460% Stock Surge in 28 Days | Avis Stock Deep Dive",
+          "url": "https://www.youtube.com/watch?v=uDnpkYxszHI",
+          "published": "2026-04-20T23:41:01+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "HEUtgcrgrNs",
+          "title": "Should More People Step Down?",
+          "url": "https://www.youtube.com/watch?v=HEUtgcrgrNs",
+          "published": "2026-04-20T23:00:15+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "MOFX56pZqZ4",
+          "title": "Miriam Adelson Bought Trump?",
+          "url": "https://www.youtube.com/watch?v=MOFX56pZqZ4",
+          "published": "2026-04-20T21:00:20+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "_qZvORxGqI0",
+          "title": "How to Never Hit Your Claude Session Limit Again",
+          "url": "https://www.youtube.com/watch?v=_qZvORxGqI0",
+          "published": "2026-04-20T20:16:08+00:00",
+          "channel": "Nate Herk | AI Automation",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "WDA-0jM8gA0",
+          "title": "ALERT: IRAN PEACE DEAL EXPIRES IN 2 DAYS...",
+          "url": "https://www.youtube.com/watch?v=WDA-0jM8gA0",
+          "published": "2026-04-20T17:06:44+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "H1v7qwoCVV4",
+          "title": "Buckley Carlson: Writing Trump’s Speeches, Trump’s Shocking Texts to MTG, and the Epstein Cover-up",
+          "url": "https://www.youtube.com/watch?v=H1v7qwoCVV4",
+          "published": "2026-04-20T17:00:34+00:00",
+          "channel": "Tucker Carlson",
+          "spreadsheet_category": "Political Commentary"
+        },
+        {
+          "videoId": "iKMs9qjrQPE",
+          "title": "Nvidia’s Empire in Danger: Has Google Just Broken Its Key Advantage? | VisualEconomik EN",
+          "url": "https://www.youtube.com/watch?v=iKMs9qjrQPE",
+          "published": "2026-04-20T16:01:13+00:00",
+          "channel": "VisualEconomik EN",
+          "spreadsheet_category": "Economics"
+        },
+        {
+          "videoId": "eyI0VR2B-fM",
+          "title": "Claude Code: All Features For Power Users",
+          "url": "https://www.youtube.com/watch?v=eyI0VR2B-fM",
+          "published": "2026-04-20T16:01:08+00:00",
+          "channel": "NeuralNine",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "4Sln_6K2z8c",
+          "title": "Hermes Agent is insane… 100,000+ github stars",
+          "url": "https://www.youtube.com/watch?v=4Sln_6K2z8c",
+          "published": "2026-04-20T15:23:46+00:00",
+          "channel": "David Ondrej",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "dDBhrWhC8tc",
+          "title": "Unlock Automation: OpenClaw Build Framework Secrets Revealed!",
+          "url": "https://www.youtube.com/watch?v=dDBhrWhC8tc",
+          "published": "2026-04-20T15:00:33+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "vvvK5220qlk",
+          "title": "Unlock AI Power: Agentic Cron Jobs Explained!",
+          "url": "https://www.youtube.com/watch?v=vvvK5220qlk",
+          "published": "2026-04-20T14:00:31+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "Xx18YRrK-Uk",
+          "title": "I Built an AI Agent in 20 Minutes - Here's How",
+          "url": "https://www.youtube.com/watch?v=Xx18YRrK-Uk",
+          "published": "2026-04-20T13:53:04+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "-eMlv_aolCE",
+          "title": "Our clients are saying No to Vibe Coding | Vibe Coding vs Manual Coding",
+          "url": "https://www.youtube.com/watch?v=-eMlv_aolCE",
+          "published": "2026-04-20T13:30:06+00:00",
+          "channel": "codebasics",
+          "spreadsheet_category": "Data Engineering"
+        },
+        {
+          "videoId": "6XORL8Bsm9w",
+          "title": "Here's a little Monday Motivation for you.",
+          "url": "https://www.youtube.com/watch?v=6XORL8Bsm9w",
+          "published": "2026-04-20T12:17:24+00:00",
+          "channel": "freeCodeCamp.org",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "qV_zdsqvc1s",
+          "title": "Modern No Code AI Route-AI Generalist to AI Builder Bootcamp Announcement",
+          "url": "https://www.youtube.com/watch?v=qV_zdsqvc1s",
+          "published": "2026-04-20T10:44:36+00:00",
+          "channel": "Krish Naik",
+          "spreadsheet_category": "Data Science & ML"
+        },
+        {
+          "videoId": "aVpv4UH7zPA",
+          "title": "How to gain AI / data experience even before graduation",
+          "url": "https://www.youtube.com/watch?v=aVpv4UH7zPA",
+          "published": "2026-04-20T04:25:07+00:00",
+          "channel": "Data Professor",
+          "spreadsheet_category": "Data Science"
+        },
+        {
+          "videoId": "jc5tyM0oo_U",
+          "title": "TOP 5 STOCKS TO WATCH AS MARKETS OPEN TOMORROW!",
+          "url": "https://www.youtube.com/watch?v=jc5tyM0oo_U",
+          "published": "2026-04-20T03:26:37+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "x8PTWgi1H4M",
+          "title": "How do “normal” people live?",
+          "url": "https://www.youtube.com/watch?v=x8PTWgi1H4M",
+          "published": "2026-04-19T23:00:54+00:00",
+          "channel": "David Ondrej",
+          "spreadsheet_category": "AI"
+        },
+        {
+          "videoId": "81_W0vzhJdw",
+          "title": "How to Build Slides Like a Top Consultant (McKinsey, BCG, Bain)",
+          "url": "https://www.youtube.com/watch?v=81_W0vzhJdw",
+          "published": "2026-04-19T19:41:04+00:00",
+          "channel": "Firm Learning",
+          "spreadsheet_category": "Career & Consulting"
+        },
+        {
+          "videoId": "9OfQsb93ZFo",
+          "title": "15 Assets That Will Make You Rich in the Next 10 Years",
+          "url": "https://www.youtube.com/watch?v=9OfQsb93ZFo",
+          "published": "2026-04-19T17:26:37+00:00",
+          "channel": "Alux.com",
+          "spreadsheet_category": "Luxury & Lifestyle"
+        },
+        {
+          "videoId": "S88mh5eNsi0",
+          "title": "Investing Pro Tutorial for Beginners | Full Course on Stock Charts & Data",
+          "url": "https://www.youtube.com/watch?v=S88mh5eNsi0",
+          "published": "2026-04-19T16:07:19+00:00",
+          "channel": "Ricky Gutierrez",
+          "spreadsheet_category": "Stock Trading"
+        },
+        {
+          "videoId": "CcHD6jMv0U8",
+          "title": "Turn YouTube Clips into Viral Content FAST!",
+          "url": "https://www.youtube.com/watch?v=CcHD6jMv0U8",
+          "published": "2026-04-19T15:00:53+00:00",
+          "channel": "Samin Yasar",
+          "spreadsheet_category": "Finance"
+        },
+        {
+          "videoId": "rP4H3w2MQs4",
+          "title": "Ponder Don't Race",
+          "url": "https://www.youtube.com/watch?v=rP4H3w2MQs4",
+          "published": "2026-04-19T13:34:08+00:00",
+          "channel": "Dimitri Bianco",
+          "spreadsheet_category": "Quantitative Finance"
+        },
+        {
+          "videoId": "nBckSQZfjhQ",
+          "title": "How Can We Offer Feedback to Our Partner Without Humiliating Them?",
+          "url": "https://www.youtube.com/watch?v=nBckSQZfjhQ",
+          "published": "2026-04-19T13:01:20+00:00",
+          "channel": "The School of Life",
+          "spreadsheet_category": "Self-Development"
+        },
+        {
+          "videoId": "F-d5DyFo3Cg",
+          "title": "What motivates people to keep contributing to open source projects?",
+          "url": "https://www.youtube.com/watch?v=F-d5DyFo3Cg",
+          "published": "2026-04-19T12:43:30+00:00",
+          "channel": "freeCodeCamp.org",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "fgr6Sm-dmmM",
+          "title": "I Replaced OpenClaw With Perplexity Computer…",
+          "url": "https://www.youtube.com/watch?v=fgr6Sm-dmmM",
+          "published": "2026-04-19T12:36:24+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "GalVcriJJxo",
+          "title": "DO not get stuck in this LOOP",
+          "url": "https://www.youtube.com/watch?v=GalVcriJJxo",
+          "published": "2026-04-19T12:16:19+00:00",
+          "channel": "Tech With Tim",
+          "spreadsheet_category": "Programming"
+        },
+        {
+          "videoId": "JO1h85br4J0",
+          "title": "Learning AI Is Getting Easier And Fun!! Get to Know How?",
+          "url": "https://www.youtube.com/watch?v=JO1h85br4J0",
+          "published": "2026-04-19T10:13:18+00:00",
+          "channel": "Krish Naik",
+          "spreadsheet_category": "Data Science & ML"
+        }
+      ]
+    }
+  ]
+}

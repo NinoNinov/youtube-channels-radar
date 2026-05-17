@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+.env.local
+*.secret
+
+# Runtime artifacts
+refresh.log
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Optional intermediate exports
+_airtable_batches.json
+_notion_pages.json
